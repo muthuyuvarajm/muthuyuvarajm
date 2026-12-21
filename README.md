@@ -10,7 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muthuyuvaraj-m-10349a421)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?logo=gmail&logoColor=white)](mailto:yuvimyuvarajyuva@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-Connect-EA4335?logo=Instagram&logoColor=pink)](https://www.instagram.com/snazzyyuvaraj?hvrq=NjIzaWl5YTV1cGcx)
-[![portfolio].(https://img.shields.io/badge/poetfolio-Contact-EA4335?logo=netlify&logoColor=white)](https://muthuyuvarajm-portfolio.netlify.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00C7B7?logo=netlify&logoColor=white)](https://muthuyuvarajm-portfolio.netlify.app/)
 </div>
 
 ## 👨‍💻 About Me
@@ -32,23 +32,23 @@ I'm a Computer Science and Engineering student specializing in **Cyber Security*
 
 ## 🚀 Featured Projects
 
-### 🛡️ [Sentinel — Security Monitoring & Incident Response](https://github.com/the-yuvarajpixel/TECHNO..STORM)
+### 🛡️ [Sentinel — Security Monitoring & Incident Response](https://github.com/muthuyuvarajm/TECHNO..STORM)
 A security-focused platform exploring privacy-aware event collection and detection workflows, including machine-identity behavior baselines, honey traps, tamper-evident audit logs, and incident response controls.  
 **Repository stack:** React, TypeScript, Node.js, Express, Firebase.
 
-### 🚨 [Puyal — Disaster & Emergency Response](https://github.com/the-yuvarajpixel/puyal)
+### 🚨 [Puyal — Disaster & Emergency Response](https://github.com/muthuyuvarajm/puyal)
 A disaster management and emergency operations application featuring location-based team assignment, incident tracking, GIS mapping, and emergency response dashboards.
 
-### 🤖 [AI Data Analyst App](https://github.com/the-yuvarajpixel/Muthuyuvaraj-M)
+### 🤖 [AI Data Analyst App](https://github.com/muthuyuvarajm/Muthuyuvaraj-M)
 A project repository containing an AI Studio application with a Node.js setup and Gemini API configuration.
 
 ## 📊 GitHub Activity
 
 <div align="center">
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=the-yuvarajpixel&show_icons=true&hide_border=true&theme=github_dark)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=muthuyuvarajm&show_icons=true&hide_border=true&theme=github_dark)
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=the-yuvarajpixel&layout=compact&hide_border=true&theme=github_dark)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=muthuyuvarajm&layout=compact&hide_border=true&theme=github_dark)
 
 </div>
 
@@ -57,9 +57,9 @@ A project repository containing an AI Studio application with a Node.js setup an
 ## 📫 Connect With Me
 
 - **LinkedIn:** [Muthuyuvaraj M](https://www.linkedin.com/in/muthuyuvaraj-m-10349a421)
-- **GitHub:** [the-yuvarajpixel](https://github.com/the-yuvarajpixel)
+- **GitHub:** [muthuyuvarajm](https://github.com/muthuyuvarajm)
 - **Email:** [yuvimyuvarajyuva@gmail.com](mailto:yuvimyuvarajyuva@gmail.com)
-- **Instagram:**[snazzyyuvaraj](https://www.instagram.com/snazzyyuvaraj?hvrq=NjIzaWl5YTV1cGcx)
+- **Instagram:** [snazzyyuvaraj](https://www.instagram.com/snazzyyuvaraj?hvrq=NjIzaWl5YTV1cGcx)
 
 ---
 
