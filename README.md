@@ -10,7 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muthuyuvaraj-m-10349a421)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?logo=gmail&logoColor=white)](mailto:yuvimyuvarajyuva@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-Connect-EA4335?logo=Instagram&logoColor=pink)](https://www.instagram.com/snazzyyuvaraj?hvrq=NjIzaWl5YTV1cGcx)
-
+[![portfolio].(https://muthuyuvarajm-portfolio.netlify.app/)
 </div>
 
 ## 👨‍💻 About Me
